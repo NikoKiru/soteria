@@ -23,13 +23,9 @@ The Soteria extension supports Chrome, Edge, and Brave.
 - Search entries
 - Copy passwords
 - Autofill detected login forms
-- Lock the vault remotely
+- Lock and unlock the vault
 
-## What It Cannot Do
-
-- Unlock the vault
-
-## If Extension Shows Not Connected
+## If It Says "Soteria isn't running"
 
 - Start the desktop app
 - Unlock the vault

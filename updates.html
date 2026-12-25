@@ -3,54 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Soteria Password Manager - Latest updates, features, and improvements.">
-    <title>Updates - Soteria Password Manager</title>
+    <title>What's new in Soteria</title>
+    <meta name="description" content="New features, fixes and security work, newest first.">
+    <meta name="theme-color" content="#3D0C27">
+    <link rel="preload" href="assets/fonts/commissioner-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="assets/soteria.png">
+    <link rel="icon" type="image/svg+xml" href="assets/soteria.svg">
+    <link rel="icon" type="image/png" sizes="256x256" href="assets/soteria.png">
     <!-- Open Graph -->
-    <meta property="og:title" content="Updates - Soteria Password Manager">
-    <meta property="og:description" content="Latest updates, features, and improvements for Soteria.">
-    <meta property="og:image" content="assets/soteria.png">
+    <meta property="og:title" content="What's new in Soteria">
+    <meta property="og:description" content="New features, fixes and security work, newest first.">
+    <meta property="og:image" content="https://nikokiru.github.io/soteria/assets/social.png">
+    <meta property="og:url" content="https://nikokiru.github.io/soteria/updates.html">
     <meta property="og:type" content="website">
     <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Updates - Soteria Password Manager">
-    <meta name="twitter:description" content="Latest updates, features, and improvements for Soteria.">
-    <meta name="twitter:image" content="assets/soteria.png">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="What's new in Soteria">
+    <meta name="twitter:description" content="New features, fixes and security work, newest first.">
+    <meta name="twitter:image" content="https://nikokiru.github.io/soteria/assets/social.png">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar scrolled">
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <!-- Navigation: the same on every page -->
+    <nav class="navbar" aria-label="Main">
         <div class="container nav-container">
             <a href="index.html" class="logo">
-                <img src="assets/soteria.png" alt="Soteria Logo" class="logo-icon">
-                <span>Soteria</span>
+                <svg viewBox="0 0 7 9" aria-hidden="true"><path fill="currentColor" d="M0 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM0 2h1v1h-1zM4 2h3v1h-3zM0 3h1v1h-1zM0 4h7v1h-7zM6 5h1v1h-1zM0 6h3v1h-3zM6 6h1v1h-1zM0 7h1v1h-1zM6 7h1v1h-1zM0 8h7v1h-7z"/></svg>
+                Soteria
             </a>
-            <ul class="nav-links">
-                <li><a href="index.html#features">Features</a></li>
-                <li><a href="getting-started.html">Get Started</a></li>
+            <button class="mobile-menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+            <ul class="nav-links" id="menu">
                 <li><a href="security.html">Security</a></li>
-                <li><a href="updates.html" class="nav-active">Updates</a></li>
-                <li><a href="https://github.com/nikokiru/soteria" target="_blank" class="btn btn-outline">GitHub</a></li>
+                <li><a href="compare.html">Compare</a></li>
+                <li><a href="updates.html" aria-current="page">Updates</a></li>
+                <li><a href="https://github.com/nikokiru/soteria">GitHub</a></li>
+                <li><a href="getting-started.html" class="btn btn-foam">Get Soteria</a></li>
             </ul>
-            <button class="mobile-menu-btn" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
         </div>
     </nav>
 
     <!-- Page Header -->
     <header class="page-header">
         <div class="container">
-            <h1>Updates</h1>
-            <p>Latest features, improvements, and fixes for Soteria.</p>
+            <h1>What's new</h1>
+            <p>New features, fixes and security work, newest first.</p>
         </div>
+        <svg class="page-mark" viewBox="0 0 7 9" aria-hidden="true"><path fill="currentColor" d="M0 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM0 2h1v1h-1zM4 2h3v1h-3zM0 3h1v1h-1zM0 4h7v1h-7zM6 5h1v1h-1zM0 6h3v1h-3zM6 6h1v1h-1zM0 7h1v1h-1zM6 7h1v1h-1zM0 8h7v1h-7z"/></svg>
     </header>
 
     <!-- Updates Feed -->
@@ -59,11 +58,86 @@
         1. Copy an existing <article class="update-card"> block below.
         2. Paste it ABOVE the most recent entry (newest first).
         3. Change the datetime attribute, date text, badge class, title, and content.
-        4. Badge classes: badge-feature (teal), badge-fix (red), badge-improvement (orange), badge-security (green).
+        4. Badge classes: badge-feature, badge-fix, badge-improvement, badge-security.
         5. Commit and push to deploy.
     -->
-    <main class="updates-feed">
+    <main class="updates-feed" id="main">
         <div class="container">
+
+            <article class="update-card">
+                <div class="update-meta">
+                    <time datetime="2026-12-25" class="update-date">December 25, 2026</time>
+                    <span class="update-badge badge-improvement">Improvement</span>
+                </div>
+                <h2 class="update-title">A new look, from the logo to the lock screen</h2>
+                <div class="update-content">
+                    <p>Soteria has a new logo: an S drawn as a Greek key, a single line that folds in on itself. The app, the extension and this website now share it, along with one rule for colour. Dark wine means locked. Light means open.</p>
+                    <ul>
+                        <li><strong>Easier to read</strong> &mdash; grey text, warnings and the password strength colours are darker, and all of them now meet the common accessibility standard for contrast.</li>
+                        <li><strong>Words instead of symbols</strong> &mdash; Show, Hide, Generate and Lock are written out in the extension.</li>
+                        <li><strong>No more Google Fonts</strong> &mdash; this website now loads nothing from other companies.</li>
+                    </ul>
+                    <p>Your vault and settings are unchanged. Reload the extension after updating the app.</p>
+                </div>
+            </article>
+
+            <article class="update-card">
+                <div class="update-meta">
+                    <time datetime="2026-12-25" class="update-date">December 25, 2026</time>
+                    <span class="update-badge badge-security">Security</span>
+                </div>
+                <h2 class="update-title">Third Audit: Exclusive Port, Safer Autofill, No Half-Saved Changes</h2>
+                <div class="update-content">
+                    <p>A third audit fixed security and reliability bugs in the app, the background service and the extension. Existing vaults keep working unchanged. Reload the extension after updating the app.</p>
+                    <ul>
+                        <li><strong>No other program can listen in</strong> &mdash; on Windows, another program could open the extension's port at the same time as Soteria and receive the master password typed into the popup. The port is now exclusive.</li>
+                        <li><strong>A failed save changes nothing</strong> &mdash; if saving failed while you changed the master password (full disk, locked file), the new password could still take effect at the next save, although you were told it had failed. Failed changes are now undone completely and reported.</li>
+                        <li><strong>Lock from the extension works again</strong> &mdash; with the desktop app open, the extension's lock button gave an error and left the vault open.</li>
+                        <li><strong>Safer autofill</strong> &mdash; logins saved for one site on shared hosting such as <code>github.io</code> are no longer offered on its neighbours. Fill stops if the page has changed, and asks first on unencrypted pages and for logins without a saved website.</li>
+                        <li><strong>Clipboard clearing everywhere</strong> &mdash; passwords copied from the extension and, on Windows, the command line are now cleared too. Locking the vault no longer cancels the clearing, and anything you copied yourself is left alone.</li>
+                        <li><strong>Locking hides everything</strong> &mdash; open entry and generator windows close when the vault locks, and time spent asleep counts towards auto-lock.</li>
+                        <li><strong>One lockout counter</strong> &mdash; the app, the background service and the command line each allowed 5 guesses. They now share one counter.</li>
+                        <li><strong>Updated libraries</strong> &mdash; <code>cryptography</code> and <code>Pillow</code> were updated past known vulnerabilities.</li>
+                        <li><strong>Fixes</strong> &mdash; the background service follows a changed vault location and takes over the port when the app closes; the command line uses the vault location set in the app; two logins captured at the same moment are both offered for saving; damaged vault files give a clear message.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="update-card">
+                <div class="update-meta">
+                    <time datetime="2026-10-10" class="update-date">October 10, 2026</time>
+                    <span class="update-badge badge-security">Security</span>
+                </div>
+                <h2 class="update-title">Browser Pairing: Only Your Browsers Can Use the Extension Port</h2>
+                <div class="update-content">
+                    <p>Until now the desktop app trusted any request that claimed to come from a browser extension, and any program on the PC could make that claim. Now each browser is paired once with a code from <strong>Settings &rarr; Browser Extension &rarr; Pair a browser</strong>, and every request without a paired code is refused.</p>
+                    <ul>
+                        <li><strong>One-time code per browser</strong> &mdash; shown once in the app, pasted into the extension popup.</li>
+                        <li><strong>Hash only</strong> &mdash; the app stores a SHA-256 hash of each code, never the code.</li>
+                        <li><strong>Revocable</strong> &mdash; <em>Unpair all</em> cuts off every browser at once.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="update-card">
+                <div class="update-meta">
+                    <time datetime="2026-10-10" class="update-date">October 10, 2026</time>
+                    <span class="update-badge badge-security">Security</span>
+                </div>
+                <h2 class="update-title">Second Audit: No More Lost Saves, Phishing-Safe Suggestions, Private Clipboard</h2>
+                <div class="update-content">
+                    <p>A second audit fixed data-loss, security and reliability bugs. Existing vaults keep working unchanged.</p>
+                    <ul>
+                        <li><strong>No more lost saves between the app and the background service</strong> &mdash; both keep the vault open, and each save rewrote the whole file, so a login saved from the extension could vanish when you edited something in the app (and the other way round). Saves now re-read the file under a cross-process lock.</li>
+                        <li><strong>Suggestions only on the right site</strong> &mdash; logins were matched by substring, so look-alike domains such as <code>github.com.evil.io</code> or <code>evil-github.com</code> were offered your GitHub login. Matching now uses the base domain.</li>
+                        <li><strong>Web pages can't drive the extension</strong> &mdash; the background script accepted vault actions (read password, delete, unlock) from the script that runs inside every web page. Only the popup may use them now.</li>
+                        <li><strong>Clipboard stays private</strong> &mdash; on Windows, copied passwords landed in clipboard history (Win+V) and cloud clipboard. They're now marked to be skipped by both.</li>
+                        <li><strong>Rate limit can't be skipped</strong> &mdash; parallel unlock attempts all slipped past the 5-try lockout; wrong current-password guesses when changing the master password weren't counted at all. Both are fixed.</li>
+                        <li><strong>Background service auto-locks</strong> &mdash; once unlocked from the extension it stayed open until logoff; it now locks after the auto-lock time without use.</li>
+                        <li><strong>Fixes</strong> &mdash; editing an entry without changing the username, and renaming a service, now save; the CLI no longer acts on the wrong entry when <code>--username</code> doesn't match; the unlock screen no longer hangs if the vault file can't be read; tray actions run on the right thread; malformed requests and settings files no longer crash anything.</li>
+                    </ul>
+                </div>
+            </article>
 
             <article class="update-card">
                 <div class="update-meta">
@@ -242,48 +316,17 @@
         </div>
     </main>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand-section">
-                    <div class="footer-brand">
-                        <img src="assets/soteria.png" alt="Soteria" class="footer-logo">
-                        <span>Soteria</span>
-                    </div>
-                    <p class="footer-tagline">A secure local password manager</p>
-                </div>
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
-                    <a href="index.html#features">Features</a>
-                    <a href="getting-started.html">Get Started</a>
-                    <a href="security.html">Security</a>
-                    <a href="updates.html">Updates</a>
-                    <a href="index.html#faq">FAQ</a>
-                </div>
-                <div class="footer-links">
-                    <h4>Resources</h4>
-                    <a href="https://github.com/nikokiru/soteria" target="_blank">GitHub</a>
-                    <a href="https://github.com/nikokiru/soteria/issues" target="_blank">Report Bug</a>
-                    <a href="https://github.com/nikokiru/soteria/blob/main/LICENSE" target="_blank">License</a>
-                    <a href="privacy.html">Privacy Policy</a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p class="footer-copyright">&copy; 2026 Soteria. Open source project.</p>
-            </div>
+            <p>Soteria is free, and collects nothing about you.</p>
+            <nav aria-label="Footer">
+                <a href="getting-started.html">Get Soteria</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="https://github.com/nikokiru/soteria/issues">Report a problem</a>
+            </nav>
         </div>
     </footer>
 
-    <script>
-        // Mobile menu toggle
-        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
-        const navLinks = document.querySelector('.nav-links');
-
-        mobileMenuBtn.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            mobileMenuBtn.classList.toggle('active');
-        });
-    </script>
+    <script src="site.js"></script>
 </body>
 </html>

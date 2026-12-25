@@ -15,6 +15,7 @@
 ## Autofill Does Not Work On A Site
 
 - Some pages use custom forms and block autofill.
+- A question before filling means the entry has no website address, or the page is not encrypted. Check the site, then add its address to the entry.
 - Use search + copy as fallback.
 - Refresh page and try again.
 

@@ -3,76 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Soteria Privacy Policy - Zero data collection, no telemetry, fully local.">
-    <title>Privacy Policy - Soteria Password Manager</title>
+    <title>Privacy - Soteria</title>
+    <meta name="description" content="Soteria collects nothing. This page says exactly what that means for the app, the extension and this website.">
+    <meta name="theme-color" content="#3D0C27">
+    <link rel="preload" href="assets/fonts/commissioner-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="assets/soteria.png">
+    <link rel="icon" type="image/svg+xml" href="assets/soteria.svg">
+    <link rel="icon" type="image/png" sizes="256x256" href="assets/soteria.png">
     <!-- Open Graph -->
-    <meta property="og:title" content="Privacy Policy - Soteria Password Manager">
-    <meta property="og:description" content="Zero data collection, no telemetry, fully local.">
-    <meta property="og:image" content="assets/soteria.png">
+    <meta property="og:title" content="Privacy - Soteria">
+    <meta property="og:description" content="Soteria collects nothing. This page says exactly what that means for the app, the extension and this website.">
+    <meta property="og:image" content="https://nikokiru.github.io/soteria/assets/social.png">
     <meta property="og:url" content="https://nikokiru.github.io/soteria/privacy.html">
     <meta property="og:type" content="website">
     <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Privacy Policy - Soteria Password Manager">
-    <meta name="twitter:description" content="Zero data collection, no telemetry, fully local.">
-    <meta name="twitter:image" content="assets/soteria.png">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Privacy - Soteria">
+    <meta name="twitter:description" content="Soteria collects nothing. This page says exactly what that means for the app, the extension and this website.">
+    <meta name="twitter:image" content="https://nikokiru.github.io/soteria/assets/social.png">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar scrolled">
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <!-- Navigation: the same on every page -->
+    <nav class="navbar" aria-label="Main">
         <div class="container nav-container">
             <a href="index.html" class="logo">
-                <img src="assets/soteria.png" alt="Soteria Logo" class="logo-icon">
-                <span>Soteria</span>
+                <svg viewBox="0 0 7 9" aria-hidden="true"><path fill="currentColor" d="M0 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM0 2h1v1h-1zM4 2h3v1h-3zM0 3h1v1h-1zM0 4h7v1h-7zM6 5h1v1h-1zM0 6h3v1h-3zM6 6h1v1h-1zM0 7h1v1h-1zM6 7h1v1h-1zM0 8h7v1h-7z"/></svg>
+                Soteria
             </a>
-            <ul class="nav-links">
-                <li><a href="index.html#features">Features</a></li>
-                <li><a href="getting-started.html">Get Started</a></li>
+            <button class="mobile-menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+            <ul class="nav-links" id="menu">
                 <li><a href="security.html">Security</a></li>
+                <li><a href="compare.html">Compare</a></li>
                 <li><a href="updates.html">Updates</a></li>
-                <li><a href="https://github.com/nikokiru/soteria" target="_blank" class="btn btn-outline">GitHub</a></li>
+                <li><a href="https://github.com/nikokiru/soteria">GitHub</a></li>
+                <li><a href="getting-started.html" class="btn btn-foam">Get Soteria</a></li>
             </ul>
-            <button class="mobile-menu-btn" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
         </div>
     </nav>
 
     <!-- Page Header -->
     <header class="page-header">
         <div class="container">
-            <h1>Privacy Policy</h1>
-            <p>Soteria collects zero data. Here's the full picture.</p>
+            <h1>Privacy</h1>
+            <p>Soteria collects nothing. This page says exactly what that means.</p>
         </div>
+        <svg class="page-mark" viewBox="0 0 7 9" aria-hidden="true"><path fill="currentColor" d="M0 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM0 2h1v1h-1zM4 2h3v1h-3zM0 3h1v1h-1zM0 4h7v1h-7zM6 5h1v1h-1zM0 6h3v1h-3zM6 6h1v1h-1zM0 7h1v1h-1zM6 7h1v1h-1zM0 8h7v1h-7z"/></svg>
     </header>
 
     <!-- Privacy Content -->
-    <main class="content-section">
+    <main class="content-section" id="main">
         <div class="container">
             <div class="whitepaper-section">
-                <p class="privacy-updated">Last updated: February 1, 2026</p>
+                <p class="privacy-updated">Last updated: December 25, 2026</p>
 
-                <h2>The Short Version</h2>
+                <h2>The short version</h2>
                 <p>Soteria does not collect, transmit, or store any of your data. Your passwords exist only on your device, encrypted with keys only you control. There is no telemetry, no analytics, no tracking, and no network communication of any kind.</p>
 
                 <hr class="section-divider">
 
-                <h2>Desktop Application</h2>
-                <h3>Data Storage</h3>
+                <h2>The desktop app</h2>
+                <h3>Your data</h3>
                 <p>All data is stored locally in an encrypted vault file at <code>~/.soteria/vault.json</code>. This file never leaves your computer. Soteria does not upload, sync, or backup your vault to any server.</p>
 
-                <h3>Network Activity</h3>
+                <h3>Network</h3>
                 <p>The desktop application makes <strong>zero outbound network connections</strong>. It does not check for updates, send crash reports, or contact any external servers. The only network activity is a localhost HTTP server (<code>127.0.0.1:8722</code>) used for browser extension communication, which is not accessible from outside your machine.</p>
 
-                <h3>Telemetry &amp; Analytics</h3>
+                <h3>Statistics</h3>
                 <p>Soteria contains <strong>no telemetry, analytics, or tracking code</strong>. No usage data, crash reports, or feature metrics are collected.</p>
 
                 <h3>Settings</h3>
@@ -80,7 +78,7 @@
 
                 <hr class="section-divider">
 
-                <h2>Browser Extension</h2>
+                <h2>The browser extension</h2>
                 <p>The browser extension communicates <strong>only with the local desktop application</strong> via <code>127.0.0.1:8722</code>. It does not contact any external servers.</p>
                 <ul>
                     <li>Passwords are fetched on demand and never cached in the extension.</li>
@@ -90,17 +88,17 @@
 
                 <hr class="section-divider">
 
-                <h2>This Website</h2>
+                <h2>This website</h2>
                 <p>This website is hosted on <strong>GitHub Pages</strong>. GitHub may collect standard web server logs (IP addresses, browser type, pages visited) as part of their hosting service. Soteria has no control over or access to this data.</p>
                 <ul>
                     <li>This site does not use cookies (beyond any set by GitHub Pages infrastructure).</li>
                     <li>This site does not use third-party analytics (no Google Analytics, no tracking pixels).</li>
-                    <li>This site loads Google Fonts, which involves a request to Google's servers. This is the only third-party resource loaded.</li>
+                    <li>This site loads nothing from other servers. Its typeface comes with the site.</li>
                 </ul>
 
                 <hr class="section-divider">
 
-                <h2>Third-Party Dependencies</h2>
+                <h2>Libraries</h2>
                 <p>Soteria's runtime dependencies are well-established open-source libraries that do not collect user data:</p>
                 <ul>
                     <li><strong>cryptography</strong> &mdash; Encryption library (no network activity)</li>
@@ -113,53 +111,22 @@
                 <hr class="section-divider">
 
                 <h2>Contact</h2>
-                <p>If you have questions about this privacy policy, please open an issue on <a href="https://github.com/nikokiru/soteria/issues" target="_blank" rel="noopener">GitHub</a>.</p>
+                <p>If you have questions about this privacy policy, please open an issue on <a href="https://github.com/nikokiru/soteria/issues">GitHub</a>.</p>
             </div>
         </div>
     </main>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand-section">
-                    <div class="footer-brand">
-                        <img src="assets/soteria.png" alt="Soteria" class="footer-logo">
-                        <span>Soteria</span>
-                    </div>
-                    <p class="footer-tagline">A secure local password manager</p>
-                </div>
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
-                    <a href="index.html#features">Features</a>
-                    <a href="getting-started.html">Get Started</a>
-                    <a href="security.html">Security</a>
-                    <a href="updates.html">Updates</a>
-                    <a href="index.html#faq">FAQ</a>
-                </div>
-                <div class="footer-links">
-                    <h4>Resources</h4>
-                    <a href="https://github.com/nikokiru/soteria" target="_blank">GitHub</a>
-                    <a href="https://github.com/nikokiru/soteria/issues" target="_blank">Report Bug</a>
-                    <a href="https://github.com/nikokiru/soteria/blob/main/LICENSE" target="_blank">License</a>
-                    <a href="privacy.html">Privacy Policy</a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p class="footer-copyright">&copy; 2026 Soteria. Open source project.</p>
-            </div>
+            <p>Soteria is free, and collects nothing about you.</p>
+            <nav aria-label="Footer">
+                <a href="getting-started.html">Get Soteria</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="https://github.com/nikokiru/soteria/issues">Report a problem</a>
+            </nav>
         </div>
     </footer>
 
-    <script>
-        // Mobile menu toggle
-        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
-        const navLinks = document.querySelector('.nav-links');
-
-        mobileMenuBtn.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            mobileMenuBtn.classList.toggle('active');
-        });
-    </script>
+    <script src="site.js"></script>
 </body>
 </html>

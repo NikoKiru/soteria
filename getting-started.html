@@ -3,84 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Get started with Soteria - Download, install, and set up your secure local password manager.">
-    <title>Getting Started - Soteria Password Manager</title>
+    <title>Get Soteria</title>
+    <meta name="description" content="Download Soteria, create your vault and connect your browser. Takes about five minutes.">
+    <meta name="theme-color" content="#3D0C27">
+    <link rel="preload" href="assets/fonts/commissioner-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="assets/soteria.png">
+    <link rel="icon" type="image/svg+xml" href="assets/soteria.svg">
+    <link rel="icon" type="image/png" sizes="256x256" href="assets/soteria.png">
     <!-- Open Graph -->
-    <meta property="og:title" content="Getting Started - Soteria Password Manager">
-    <meta property="og:description" content="Download, install, and set up your secure local password manager.">
-    <meta property="og:image" content="assets/soteria.png">
+    <meta property="og:title" content="Get Soteria">
+    <meta property="og:description" content="Download Soteria, create your vault and connect your browser. Takes about five minutes.">
+    <meta property="og:image" content="https://nikokiru.github.io/soteria/assets/social.png">
     <meta property="og:url" content="https://nikokiru.github.io/soteria/getting-started.html">
     <meta property="og:type" content="website">
     <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Getting Started - Soteria Password Manager">
-    <meta name="twitter:description" content="Download, install, and set up your secure local password manager.">
-    <meta name="twitter:image" content="assets/soteria.png">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Get Soteria">
+    <meta name="twitter:description" content="Download Soteria, create your vault and connect your browser. Takes about five minutes.">
+    <meta name="twitter:image" content="https://nikokiru.github.io/soteria/assets/social.png">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar scrolled">
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <!-- Navigation: the same on every page -->
+    <nav class="navbar" aria-label="Main">
         <div class="container nav-container">
             <a href="index.html" class="logo">
-                <img src="assets/soteria.png" alt="Soteria Logo" class="logo-icon">
-                <span>Soteria</span>
+                <svg viewBox="0 0 7 9" aria-hidden="true"><path fill="currentColor" d="M0 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM0 2h1v1h-1zM4 2h3v1h-3zM0 3h1v1h-1zM0 4h7v1h-7zM6 5h1v1h-1zM0 6h3v1h-3zM6 6h1v1h-1zM0 7h1v1h-1zM6 7h1v1h-1zM0 8h7v1h-7z"/></svg>
+                Soteria
             </a>
-            <ul class="nav-links">
-                <li><a href="index.html#features">Features</a></li>
-                <li><a href="getting-started.html" class="nav-active">Get Started</a></li>
+            <button class="mobile-menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+            <ul class="nav-links" id="menu">
                 <li><a href="security.html">Security</a></li>
+                <li><a href="compare.html">Compare</a></li>
                 <li><a href="updates.html">Updates</a></li>
-                <li><a href="https://github.com/nikokiru/soteria" target="_blank" class="btn btn-outline">GitHub</a></li>
+                <li><a href="https://github.com/nikokiru/soteria">GitHub</a></li>
+                <li><a href="getting-started.html" class="btn btn-foam" aria-current="page">Get Soteria</a></li>
             </ul>
-            <button class="mobile-menu-btn" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
         </div>
     </nav>
 
     <!-- Page Header -->
     <header class="page-header">
         <div class="container">
-            <h1>Get Started with Soteria</h1>
-            <p>Download, install, and secure your passwords in under five minutes.</p>
+            <h1>Get Soteria</h1>
+            <p>Download it, choose a master password and add your first login. It takes about five minutes.</p>
         </div>
+        <svg class="page-mark" viewBox="0 0 7 9" aria-hidden="true"><path fill="currentColor" d="M0 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM0 2h1v1h-1zM4 2h3v1h-3zM0 3h1v1h-1zM0 4h7v1h-7zM6 5h1v1h-1zM0 6h3v1h-3zM6 6h1v1h-1zM0 7h1v1h-1zM6 7h1v1h-1zM0 8h7v1h-7z"/></svg>
     </header>
+
+    <main id="main">
 
     <!-- Download Section -->
     <section class="content-section">
         <div class="container">
             <div class="section-header">
                 <h2>Download</h2>
-                <p>Get the latest release for your platform.</p>
+                
             </div>
             <div class="download-grid">
-                <a href="https://github.com/nikokiru/soteria/releases/latest" target="_blank" class="download-card">
-                    <div class="download-icon">
-                        <svg viewBox="0 0 24 24" fill="currentColor" width="48" height="48">
-                            <path d="M3 17v3c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-3H3zm9-11.17V14h2V5.83l3.59 3.58L19 8l-7-7-7 7 1.41 1.41L10 5.83z" transform="rotate(180, 12, 12)"/>
-                        </svg>
-                    </div>
-                    <h3>Windows Installer</h3>
-                    <p>Download <code>SoteriaApp.exe</code> from the latest GitHub release.</p>
-                    <span class="download-badge">Latest Release</span>
+                <a href="https://github.com/nikokiru/soteria/releases/latest" class="download-card">
+                    <h3>Download for Windows</h3>
+                    <p>Get <code>SoteriaApp.zip</code> from the latest release on GitHub. There's nothing to install: unpack it and run.</p>
                 </a>
-                <a href="https://github.com/nikokiru/soteria" target="_blank" class="download-card">
-                    <div class="download-icon">
-                        <svg viewBox="0 0 24 24" fill="currentColor" width="48" height="48">
-                            <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/>
-                        </svg>
-                    </div>
-                    <h3>Run from Source</h3>
-                    <p>Clone the repository and run with Python 3.9+ on any platform.</p>
-                    <span class="download-badge">Windows / macOS / Linux</span>
+                <a href="https://github.com/nikokiru/soteria" class="download-card">
+                    <h3>Run it from source</h3>
+                    <p>With Python 3.10 or newer, on Windows, macOS or Linux.</p>
                 </a>
             </div>
         </div>
@@ -90,14 +78,14 @@
     <section class="content-section content-section-alt">
         <div class="container">
             <div class="section-header">
-                <h2>Installation</h2>
-                <p>Choose your preferred method.</p>
+                <h2>Set it up</h2>
+                
             </div>
 
             <div class="install-tabs">
-                <button class="install-tab active" data-tab="gui">Desktop App</button>
-                <button class="install-tab" data-tab="source">From Source</button>
-                <button class="install-tab" data-tab="extension">Browser Extension</button>
+                <button class="install-tab active" aria-pressed="true" data-tab="gui">Desktop app</button>
+                <button class="install-tab" aria-pressed="false" data-tab="source">From source</button>
+                <button class="install-tab" aria-pressed="false" data-tab="extension">Browser extension</button>
             </div>
 
             <!-- GUI Install -->
@@ -106,29 +94,29 @@
                     <div class="guide-step">
                         <div class="guide-step-number">1</div>
                         <div class="guide-step-content">
-                            <h3>Download the Release</h3>
-                            <p>Go to the <a href="https://github.com/nikokiru/soteria/releases/latest" target="_blank">GitHub Releases</a> page and download <code>SoteriaApp.zip</code>.</p>
+                            <h3>Download the release</h3>
+                            <p>Go to the <a href="https://github.com/nikokiru/soteria/releases/latest">GitHub Releases</a> page and download <code>SoteriaApp.zip</code>.</p>
                         </div>
                     </div>
                     <div class="guide-step">
                         <div class="guide-step-number">2</div>
                         <div class="guide-step-content">
-                            <h3>Extract and Run</h3>
+                            <h3>Unpack and run it</h3>
                             <p>Extract the zip to a folder (e.g. <code>C:\Program Files\Soteria</code>) and run <code>SoteriaApp.exe</code>.</p>
                         </div>
                     </div>
                     <div class="guide-step">
                         <div class="guide-step-number">3</div>
                         <div class="guide-step-content">
-                            <h3>Create Your Vault</h3>
+                            <h3>Choose a master password</h3>
                             <p>On first launch, you'll be prompted to create a master password. This is the only password you need to remember. Choose something strong&mdash;at least 8 characters.</p>
                         </div>
                     </div>
                     <div class="guide-step">
                         <div class="guide-step-number">4</div>
                         <div class="guide-step-content">
-                            <h3>Start Adding Passwords</h3>
-                            <p>Press <kbd>Ctrl</kbd>+<kbd>N</kbd> or click the <strong>+</strong> button to add your first entry. You can generate strong passwords with the built-in generator (<kbd>Ctrl</kbd>+<kbd>G</kbd>).</p>
+                            <h3>Add your first password</h3>
+                            <p>Press <kbd>Ctrl</kbd>+<kbd>N</kbd> or click <strong>Add password</strong> to add your first entry. You can generate strong passwords with the built-in generator (<kbd>Ctrl</kbd>+<kbd>G</kbd>).</p>
                         </div>
                     </div>
                 </div>
@@ -140,7 +128,7 @@
                     <div class="guide-step">
                         <div class="guide-step-number">1</div>
                         <div class="guide-step-content">
-                            <h3>Clone the Repository</h3>
+                            <h3>Clone the repository</h3>
                             <div class="code-block">
                                 <code>git clone https://github.com/nikokiru/soteria.git<br>cd soteria</code>
                             </div>
@@ -149,7 +137,7 @@
                     <div class="guide-step">
                         <div class="guide-step-number">2</div>
                         <div class="guide-step-content">
-                            <h3>Install Dependencies</h3>
+                            <h3>Install the dependencies</h3>
                             <div class="code-block">
                                 <code>pip install -r requirements.txt</code>
                             </div>
@@ -158,7 +146,7 @@
                     <div class="guide-step">
                         <div class="guide-step-number">3</div>
                         <div class="guide-step-content">
-                            <h3>Launch the App</h3>
+                            <h3>Start the app</h3>
                             <div class="code-block">
                                 <code># GUI mode<br>python main.py --gui<br><br># CLI mode<br>python main.py init&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Create vault<br>python main.py add GitHub user # Add entry<br>python main.py list&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# List all</code>
                             </div>
@@ -167,7 +155,7 @@
                     <div class="guide-step">
                         <div class="guide-step-number">4</div>
                         <div class="guide-step-content">
-                            <h3>Optional: Build an Executable</h3>
+                            <h3>Optional: build an .exe</h3>
                             <div class="code-block">
                                 <code>pip install -r requirements-dev.txt<br>.\build.bat</code>
                             </div>
@@ -183,28 +171,28 @@
                     <div class="guide-step">
                         <div class="guide-step-number">1</div>
                         <div class="guide-step-content">
-                            <h3>Ensure the Desktop App is Running</h3>
+                            <h3>Start the desktop app</h3>
                             <p>The browser extension communicates with the desktop app via localhost. Launch the GUI or headless service first.</p>
                         </div>
                     </div>
                     <div class="guide-step">
                         <div class="guide-step-number">2</div>
                         <div class="guide-step-content">
-                            <h3>Load the Extension</h3>
+                            <h3>Load the extension</h3>
                             <p>Open <code>chrome://extensions</code> (or <code>edge://extensions</code>), enable <strong>Developer mode</strong>, click <strong>Load unpacked</strong>, and select the <code>browser_extension/</code> folder from the repository.</p>
                         </div>
                     </div>
                     <div class="guide-step">
                         <div class="guide-step-number">3</div>
                         <div class="guide-step-content">
-                            <h3>Unlock and Search</h3>
+                            <h3>Unlock and search</h3>
                             <p>Click the Soteria extension icon. If your vault is unlocked in the desktop app, you can search and autofill passwords directly from the browser.</p>
                         </div>
                     </div>
                     <div class="guide-step">
                         <div class="guide-step-number">4</div>
                         <div class="guide-step-content">
-                            <h3>Autofill on Login Pages</h3>
+                            <h3>Fill in logins</h3>
                             <p>When you visit a login page, the extension automatically detects form fields and suggests matching credentials based on the domain.</p>
                         </div>
                     </div>
@@ -217,12 +205,12 @@
     <section class="content-section">
         <div class="container">
             <div class="section-header">
-                <h2>CLI Quick Reference</h2>
-                <p>Common commands for the command-line interface.</p>
+                <h2>Commands</h2>
+                <p>For the terminal, when you run Soteria from source.</p>
             </div>
             <div class="cli-reference">
                 <div class="cli-group">
-                    <h3>Vault Management</h3>
+                    <h3>The vault</h3>
                     <div class="cli-command">
                         <code>python main.py init</code>
                         <span>Create a new vault</span>
@@ -233,7 +221,7 @@
                     </div>
                 </div>
                 <div class="cli-group">
-                    <h3>Password Operations</h3>
+                    <h3>Logins</h3>
                     <div class="cli-command">
                         <code>python main.py add &lt;service&gt; &lt;username&gt;</code>
                         <span>Add a new entry</span>
@@ -256,7 +244,7 @@
                     </div>
                 </div>
                 <div class="cli-group">
-                    <h3>Password Generation</h3>
+                    <h3>New passwords</h3>
                     <div class="cli-command">
                         <code>python main.py generate --length 24 --clip</code>
                         <span>Generate and copy a 24-char password</span>
@@ -274,12 +262,12 @@
     <section class="content-section">
         <div class="container">
             <div class="section-header">
-                <h2>Keyboard Shortcuts</h2>
-                <p>Work faster with built-in hotkeys in the desktop app.</p>
+                <h2>Keyboard shortcuts</h2>
+                
             </div>
             <div class="cli-reference">
                 <div class="cli-group">
-                    <h3>Desktop App</h3>
+                    <h3>In the app</h3>
                     <div class="cli-command">
                         <code>Ctrl + N</code>
                         <span>Add new entry</span>
@@ -302,7 +290,7 @@
                     </div>
                 </div>
                 <div class="cli-group">
-                    <h3>Global (System-wide)</h3>
+                    <h3>From anywhere in Windows</h3>
                     <div class="cli-command">
                         <code>Ctrl + Alt + P</code>
                         <span>Show/hide Soteria (configurable)</span>
@@ -316,81 +304,38 @@
     <section class="content-section content-section-alt">
         <div class="container">
             <div class="section-header">
-                <h2>Next Steps</h2>
-                <p>Make the most of Soteria.</p>
+                <h2>Read next</h2>
+                
             </div>
             <div class="next-steps-grid">
                 <a href="security.html" class="next-step-card">
-                    <div class="next-step-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-                    <h3>Security Details</h3>
+                    <h3>Security</h3>
                     <p>Learn about the encryption, key derivation, and threat model behind Soteria.</p>
                 </a>
-                <a href="https://github.com/nikokiru/soteria" target="_blank" class="next-step-card">
-                    <div class="next-step-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
-                    <h3>Source Code</h3>
+                <a href="https://github.com/nikokiru/soteria" class="next-step-card">
+                    <h3>Source code</h3>
                     <p>Browse the code, file issues, and contribute on GitHub.</p>
                 </a>
                 <a href="updates.html" class="next-step-card">
-                    <div class="next-step-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></div>
                     <h3>Updates</h3>
                     <p>Stay up to date with the latest features and improvements.</p>
                 </a>
             </div>
         </div>
     </section>
+    </main>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand-section">
-                    <div class="footer-brand">
-                        <img src="assets/soteria.png" alt="Soteria" class="footer-logo">
-                        <span>Soteria</span>
-                    </div>
-                    <p class="footer-tagline">A secure local password manager</p>
-                </div>
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
-                    <a href="index.html#features">Features</a>
-                    <a href="getting-started.html">Get Started</a>
-                    <a href="security.html">Security</a>
-                    <a href="updates.html">Updates</a>
-                    <a href="index.html#faq">FAQ</a>
-                </div>
-                <div class="footer-links">
-                    <h4>Resources</h4>
-                    <a href="https://github.com/nikokiru/soteria" target="_blank">GitHub</a>
-                    <a href="https://github.com/nikokiru/soteria/issues" target="_blank">Report Bug</a>
-                    <a href="https://github.com/nikokiru/soteria/blob/main/LICENSE" target="_blank">License</a>
-                    <a href="privacy.html">Privacy Policy</a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p class="footer-copyright">&copy; 2026 Soteria. Open source project.</p>
-            </div>
+            <p>Soteria is free, and collects nothing about you.</p>
+            <nav aria-label="Footer">
+                <a href="getting-started.html">Get Soteria</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="https://github.com/nikokiru/soteria/issues">Report a problem</a>
+            </nav>
         </div>
     </footer>
 
-    <script>
-        // Mobile menu toggle
-        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
-        const navLinks = document.querySelector('.nav-links');
-
-        mobileMenuBtn.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            mobileMenuBtn.classList.toggle('active');
-        });
-
-        // Install tabs
-        document.querySelectorAll('.install-tab').forEach(tab => {
-            tab.addEventListener('click', () => {
-                document.querySelectorAll('.install-tab').forEach(t => t.classList.remove('active'));
-                document.querySelectorAll('.install-content').forEach(c => c.classList.remove('active'));
-                tab.classList.add('active');
-                document.getElementById('tab-' + tab.dataset.tab).classList.add('active');
-            });
-        });
-    </script>
+    <script src="site.js"></script>
 </body>
 </html>

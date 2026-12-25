@@ -27,9 +27,10 @@ Default location: `~/.soteria/vault.json`
 ## Runtime Protections
 
 - Auto-lock timeout
-- Clipboard auto-clear
-- Exponential unlock rate limiting
-- Localhost-only IPC (`127.0.0.1:8722`)
+- Clipboard auto-clear, in the app and the extension
+- Exponential unlock rate limiting, shared by the app, the background service and the CLI
+- Localhost-only IPC (`127.0.0.1:8722`) on a port no other program can share
+- Autofill only on the page you opened the popup on
 - CORS origin validation for extension requests
 
 ## Threat Model Summary
